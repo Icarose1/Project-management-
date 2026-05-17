@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Listening Lab",
+  "description": "A modern English listening and speaking platform for high school and university students featuring structured lessons, interactive quizzes, and progress tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
